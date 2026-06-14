@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+python-multipart
+groq
+google-generativeai
+edge-tts
+faiss-cpu
+sentence-transformers
+numpy
