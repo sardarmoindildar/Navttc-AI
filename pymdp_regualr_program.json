@@ -1,0 +1,201 @@
+{
+  "organization": "Government of Pakistan",
+  "commission": "National Vocational and Technical Training Commission (NAVTTC)",
+  "programs": [
+    "Prime Minister’s Youth Skills Development Program",
+    "Prime Minister’s Hunarmand Pakistan Program - Skills for All"
+  ],
+  "courses": [
+    {
+      "course_title": "E-Commerce",
+      "duration": "3 Months",
+      "entry_level": "Intermediate",
+      "teacher_eligibility": "Bachelors/Marketing/ Business/IT having three years Experience in e-commerce, online marketing, and digital sales.",
+      "execution_plan": {
+        "duration_weeks": 12,
+        "class_hours_per_day": 4,
+        "theory_percentage": 20,
+        "practical_percentage": 80,
+        "weekly_hours": 20,
+        "total_contact_hours": 260
+      },
+      "job_opportunities": [
+        "Freelancing Platforms (Fiverr, Upwork, Freelancer)",
+        "Software Houses",
+        "E-Commerce Platforms (Daraz, Shopify, Magento)",
+        "Global E-Commerce Companies (Amazon, eBay, Alibaba)"
+      ],
+      "weekly_modules": [
+        { "week": 1, "topics": ["Introduction to E-Commerce", "Types of E-Commerce Models", "Domain Registration and Hosting", "Tools and Technologies"] },
+        { "week": 2, "topics": ["Building E-Commerce Websites", "Platform Selection (Shopify, WooCommerce, Magento)", "Designing UI", "Product Management"] },
+        { "week": 3, "topics": ["Payment Gateways and Security", "SSL Certificates", "Refund Policies", "Fraud Prevention"] },
+        { "week": 4, "topics": ["Digital Marketing for E-Commerce", "SEO Basics", "Social Media Marketing", "Email Marketing", "Paid Advertising"] },
+        { "week": 5, "topics": ["Inventory and Logistics Management", "Stock Levels", "Shipping Methods", "Dropshipping vs. In-House", "Handling Returns"] },
+        { "week": 6, "topics": ["E-Commerce Analytics and Optimization", "Google Analytics", "Tracking User Behavior", "A/B Testing"] },
+        { "week": 7, "topics": ["Customer Relationship Management (CRM)", "Customer Segmentation", "CRM Email Campaigns", "Feedback Management"] },
+        { "week": 8, "topics": ["Mobile E-Commerce (M-Commerce)", "Mobile Optimization", "App Building", "Mobile Wallets", "Mobile SEO"] },
+        { "week": 9, "topics": ["Scaling E-Commerce Globally", "Localization", "International Shipping", "Tax Compliance"] },
+        { "week": 10, "topics": ["Legal and Ethical Considerations", "Data Privacy (GDPR)", "Intellectual Property", "Cybersecurity"] },
+        { "week": 11, "topics": ["Freelancing and Entrepreneurship", "Freelance Platforms", "Client Management", "Scaling Business"] },
+        { "week": 12, "topics": ["Capstone Project and Final Evaluation", "Website/App Prototype", "Marketing Strategies", "Final Presentation"] }
+      ]
+    },
+    {
+      "course_title": "Digital Marketing & SEO",
+      "duration": "3 Months",
+      "entry_level": "Intermediate",
+      "teacher_eligibility": "Bachelor Computer Science/Marketing/ Business/IT having 3 years experience in digital marketing, SEO, SEM, social media marketing, and content marketing.",
+      "execution_plan": {
+        "duration_weeks": 12,
+        "class_hours_per_day": 4,
+        "theory_percentage": 20,
+        "practical_percentage": 80
+      },
+      "job_opportunities": [
+        "Digital Marketing Experts",
+        "SEO Experts",
+        "Social Media Manager",
+        "E-commerce Expert",
+        "Lead Generation"
+      ],
+      "weekly_modules": [
+        { "week": 1, "topics": ["Introduction SEO", "Search Engine Workings", "History of SEO", "Algorithm Updates"] },
+        { "week": 2, "topics": ["Keyword Research Process", "Keyword Types", "Analysis Tools", "LSI Keywords"] },
+        { "week": 3, "topics": ["On-Page SEO", "Meta Tags", "Structured Data", "Image Optimization"] },
+        { "week": 4, "topics": ["On-Page SEO Continued", "Content Auditing", "Site Security", "Mobile Responsiveness"] },
+        { "week": 5, "topics": ["Off-Page SEO", "Backlinks", "Guest Posting", "Brand Mentions"] },
+        { "week": 6, "topics": ["Technical SEO", "Site Architecture", "Canonicalization", "Robots.txt", "XML Sitemaps"] },
+        { "week": 7, "topics": ["Technical SEO Continued", "Midterm Exam", "Google Analytics Setup"] },
+        { "week": 8, "topics": ["Content Writing & Social Media Marketing", "Social Media Strategy", "Content Calendars"] },
+        { "week": 9, "topics": ["Search Engine Marketing / PPC", "SEM Strategies", "Google Ads", "Bing Search Marketing"] },
+        { "week": 10, "topics": ["Search Engine Marketing / PPC Continued", "Sales Copy", "Infographics", "Reverse Guest Posting"] },
+        { "week": 11, "topics": ["Email Marketing", "Email Service Providers", "Email Segments", "Automation"] },
+        { "week": 12, "topics": ["YouTube Marketing", "Channel Branding", "SEO for Videos", "Analytics"] },
+        { "week": 13, "topics": ["Introduction to Freelancing", "Freelance Platforms", "Profile Creation"] }
+      ]
+    },
+    {
+      "course_title": "AI (Robotics)",
+      "duration": "3 Months",
+      "entry_level": "Bachelor in IT/CS/Maths/Statistics/Economics/Physics or Engineering (or 5th Semester)",
+      "teacher_eligibility": "Bachelors in computer science/Robotics/EEE/SE/AI/mechatronics having 3 Years experience in IoT/ML/AI programming.",
+      "execution_plan": {
+        "duration_weeks": 12,
+        "class_hours_per_day": 4,
+        "theory_percentage": 20,
+        "practical_percentage": 80,
+        "weekly_hours": 20,
+        "total_contact_hours": 260
+      },
+      "job_opportunities": [
+        "Robotics Technician",
+        "AI Consultant",
+        "Autonomous Vehicle Technician",
+        "Data Science / ML / NLP roles"
+      ],
+      "weekly_modules": [
+        { "week": 1, "topics": ["Introduction to AI and Robotics", "History and Applications", "Basic Programming", "Intro to ML and Computer Vision"] },
+        { "week": 2, "topics": ["Programming Fundamentals", "OOP", "Data Structures", "Git Basics", "Cloud Computing"] },
+        { "week": 3, "topics": ["Machine Learning Basics", "Linear/Logistic Regression", "SVM", "Decision Trees", "Neural Networks"] },
+        { "week": 4, "topics": ["Computer Vision", "Image Filtering", "Edge Detection", "Object Tracking", "Segmentation"] },
+        { "week": 5, "topics": ["Natural Language Processing", "Tokenization", "NER", "Sentiment Analysis", "Machine Translation"] },
+        { "week": 6, "topics": ["Reinforcement Learning", "MDPs", "Q-Learning", "Policy Gradient Methods", "Multi-Agent RL"] },
+        { "week": 7, "topics": ["Deep Learning Basics", "CNNs", "RNNs/LSTMs", "Autoencoders", "Transfer Learning"] },
+        { "week": 8, "topics": ["Robotics Control", "Kinematics", "Robot Dynamics", "Trajectory Planning"] },
+        { "week": 9, "topics": ["Reinforcement Learning for Robotics", "Deep Q-Learning", "PPO", "Industrial Automation Case Studies"] },
+        { "week": 10, "topics": ["Advanced Computer Vision", "Object Detection", "Generative Models (GANs)", "3D Computer Vision"] },
+        { "week": 11, "topics": ["Deep Reinforcement Learning", "DRL Frameworks", "Actor-Critic Methods", "RL for Games"] },
+        { "week": 12, "topics": ["Robotics Perception", "Sensors/LiDAR", "SLAM", "Final Project"] }
+      ]
+    },
+    {
+      "course_title": "Advanced Welding",
+      "duration": "6 Months",
+      "entry_level": "Middle",
+      "teacher_eligibility": "Minimum DAE in Metallurgy/Mechanical with 3 years experience, OR Intermediate with 1 year certificate and 3 years experience.",
+      "execution_plan": {
+        "duration_weeks": 26,
+        "class_hours_per_day": 4,
+        "theory_percentage": 20,
+        "practical_percentage": 80,
+        "weekly_hours": 20,
+        "total_contact_hours": 520
+      },
+      "job_opportunities": [
+        "Fitters",
+        "Fabricators",
+        "Argon welders",
+        "CO2 Welders",
+        "Welding supervisors/inspectors"
+      ],
+      "weekly_modules": [
+        { "week": 1, "topics": ["Engineering Practice and Introduction", "Safety Procedures", "PPE"] },
+        { "week": 2, "topics": ["Oxyfuel Cutting Skills"] },
+        { "week": 3, "topics": ["Plasma Arc Cutting Skills"] },
+        { "week": 4, "topics": ["Air-Carbon Cutting and Gouging"] },
+        { "week": 5, "topics": ["Preparation of Base Metal", "Joint Design"] },
+        { "week": 6, "topics": ["Quality of Welds using Non-Destructive Testing (NDT)", "Welding Codes"] },
+        { "week": 7, "topics": ["Shielded Metal Arc Welding (SMAW)", "Equipment and Setup"] },
+        { "week": 8, "topics": ["Groove Welds with SMAW", "Open-Root Groove Welds"] },
+        { "week": 9, "topics": ["Interpret Welding Symbols"] },
+        { "week": 10, "topics": ["Physical Characteristics and Mechanical Properties of Metal", "Metallurgy"] },
+        { "week": 11, "topics": ["GMAW/FCAW Equipment and Filler Metals"] },
+        { "week": 12, "topics": ["Gas Metal Arc Welding (GMAW) Process"] },
+        { "week": 13, "topics": ["Midterm Exam"] },
+        { "week": 14, "topics": ["Flux Cored Arc Welding (FCAW) Process"] },
+        { "week": 15, "topics": ["Gas Tungsten Arc Welding (GTAW) Equipment"] },
+        { "week": 16, "topics": ["Gas Tungsten Arc Welding (GTAW) Process"] },
+        { "week": 17, "topics": ["Resistance Welding (RW) Process"] },
+        { "week": 18, "topics": ["Special Welding and Cutting Processes (Friction, Laser, Ultrasonic)"] },
+        { "week": 19, "topics": ["Welding Robotics", "Mechanization"] },
+        { "week": 20, "topics": ["Testing of Materials and Heat Treatment"] },
+        { "week": "21-22", "topics": ["Capstone Project", "Employable Project / OJT"] },
+        { "week": 23, "topics": ["Introduction to Freelancing"] },
+        { "week": 24, "topics": ["Professional Practice Methods & Legal Side"] },
+        { "week": 25, "topics": ["Preparing Portfolio"] },
+        { "week": 26, "topics": ["Entrepreneurship and Final Assessment"] }
+      ]
+    },
+    {
+      "course_title": "Advance CNC Operator",
+      "duration": "6 Months",
+      "entry_level": "Matric",
+      "teacher_eligibility": "Minimum DAE with Certification in CNC Operations and 3 years experience, OR BE Mechanical with 2 years experience.",
+      "execution_plan": {
+        "duration_weeks": 26,
+        "class_hours_per_day": 4,
+        "theory_percentage": 20,
+        "practical_percentage": 80,
+        "weekly_hours": 24,
+        "total_contact_hours": 600
+      },
+      "job_opportunities": [
+        "Tool and die Mold operator",
+        "CNC Operator and designer",
+        "Auto parts manufacturer",
+        "Dies and Mold manufacturer"
+      ],
+      "weekly_modules": [
+        { "week": 1, "topics": ["Introduction", "Machine Shop Safety", "Health & Safety"] },
+        { "week": 2, "topics": ["Measurement and Drawing", "Tolerances"] },
+        { "week": 3, "topics": ["Coordinates System", "Geometry/Algebra"] },
+        { "week": 4, "topics": ["Machine Preparation and Operating", "Spindle Rotation"] },
+        { "week": 5, "topics": ["Operating CNC Machine", "Workpiece Offset", "G and M Codes"] },
+        { "week": 6, "topics": ["CNC Programs for Turning", "Straight Turning", "Facing"] },
+        { "week": "7-8", "topics": ["CNC Programs using G71 Type 2 Cycle", "Threading", "Drilling", "Boring"] },
+        { "week": "9-12", "topics": ["CAD/CAM", "2D/3D Drawings", "Power Shape", "Extrusions", "Primitives"] },
+        { "week": 13, "topics": ["Mid Term Examination"] },
+        { "week": "14-17", "topics": ["Power Mill", "Vertical Machining Center (VMC)", "Tool Selection", "NC Code Creation"] },
+        { "week": 18, "topics": ["VMC Work Offset", "CV Building"] },
+        { "week": 19, "topics": ["Manual Programming", "Program Structure"] },
+        { "week": 20, "topics": ["Milling Operations on VMC", "Face Milling", "Slot Milling"] },
+        { "week": 21, "topics": ["Practical Activity (CNC Turning)"] },
+        { "week": 22, "topics": ["Practical Activity (Power Shape + Power Mill + VMC)"] },
+        { "week": 23, "topics": ["CNC EDM Designing and Operating"] },
+        { "week": 24, "topics": ["Developing Programs on CNC EDM", "Entrepreneurship"] },
+        { "week": 25, "topics": ["CNC Wire Cut Designing and Operating"] },
+        { "week": 26, "topics": ["Overseas Employment", "Final Assessment"] }
+      ]
+    }
+  ]
+}

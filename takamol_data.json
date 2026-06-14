@@ -1,0 +1,147 @@
+{
+    "schedule": [
+        {
+            "Day": "Monday",
+            "Trade": "Baker",
+            "Timing": "12:00 PM to 14:00 PM"
+        },
+        {
+            "Day": "Monday",
+            "Trade": "Barber",
+            "Timing": "12:30 PM to 14:30 PM"
+        },
+        {
+            "Day": "Monday",
+            "Trade": "Blacksmith",
+            "Timing": "13:00 PM to 15:00 PM"
+        },
+        {
+            "Day": "Monday",
+            "Trade": "HVACR",
+            "Timing": "13:30 PM to 15:30 PM"
+        },
+        {
+            "Day": "Monday",
+            "Trade": "Auto Plumber",
+            "Timing": "14:00 PM to 16:00 PM"
+        },
+        {
+            "Day": "Monday",
+            "Trade": "Nail Care Specialist",
+            "Timing": "14:30 PM to 16:30 PM"
+        },
+        {
+            "Day": "Tuesday",
+            "Trade": "Hospitality Food Services",
+            "Timing": "12:00 PM to 14:00 PM"
+        },
+        {
+            "Day": "Tuesday",
+            "Trade": "Electrical DMT",
+            "Timing": "12:30 PM to 14:30 PM"
+        },
+        {
+            "Day": "Tuesday",
+            "Trade": "Tailoring",
+            "Timing": "13:00 PM to 15:00 PM"
+        },
+        {
+            "Day": "Tuesday",
+            "Trade": "Electrician",
+            "Timing": "13:30 PM to 15:30 PM"
+        },
+        {
+            "Day": "Tuesday",
+            "Trade": "Welding",
+            "Timing": "14:00 PM to 16:00 PM"
+        },
+        {
+            "Day": "Tuesday",
+            "Trade": "Power cable connector",
+            "Timing": "14:30 PM to 16:00 PM"
+        },
+        {
+            "Day": "Tuesday",
+            "Trade": "Pipe Installer",
+            "Timing": "15:00 PM to 17:00 PM"
+        },
+        {
+            "Day": "Wednesday",
+            "Trade": "Chef",
+            "Timing": "12:00 PM to 14:00 PM"
+        },
+        {
+            "Day": "Wednesday",
+            "Trade": "Tailoring",
+            "Timing": "12:30 PM to 14:30 PM"
+        },
+        {
+            "Day": "Wednesday",
+            "Trade": "Barber",
+            "Timing": "13:00 PM to 15:00 PM"
+        },
+        {
+            "Day": "Wednesday",
+            "Trade": "Auto Electrician",
+            "Timing": "13:30 PM to 15:30 PM"
+        },
+        {
+            "Day": "Wednesday",
+            "Trade": "Tilling",
+            "Timing": "14:00 PM to 16:00 PM"
+        },
+        {
+            "Day": "Wednesday",
+            "Trade": "Building Electrician",
+            "Timing": "14:30 PM to 16:00 PM"
+        },
+        {
+            "Day": "Wednesday",
+            "Trade": "Construction & building",
+            "Timing": "15:00 PM to 17:00 PM"
+        },
+        {
+            "Day": "Thursday",
+            "Trade": "Hospitality Food Services",
+            "Timing": "12:00 PM to 14:00 PM"
+        },
+        {
+            "Day": "Thursday",
+            "Trade": "Hair Dresser",
+            "Timing": "12:30 PM to 14:30 PM"
+        },
+        {
+            "Day": "Thursday",
+            "Trade": "Auto Mechanic",
+            "Timing": "13:00 PM to 15:00 PM"
+        },
+        {
+            "Day": "Thursday",
+            "Trade": "Plumbing",
+            "Timing": "13:30 PM to 15:30 PM"
+        },
+        {
+            "Day": "Thursday",
+            "Trade": "Power Line Operator",
+            "Timing": "14:00 PM to 16:00 PM"
+        },
+        {
+            "Day": "Thursday",
+            "Trade": "HVAC Mechanic",
+            "Timing": "14:30 PM to 16:00 PM"
+        }
+    ],
+    "rules_and_sop": {
+        "eligibility_criteria": [
+            "The candidate must possess a valid examination ticket.",
+            "The candidate must have a valid passport.",
+            "The candidate must arrive at least 15 minutes before the scheduled exam time."
+        ],
+        "ineligible_candidates": [
+            "Candidates who have taken the test within the last 5 years are not eligible.",
+            "Such candidates may reappear for the test only after the completion of 5 years.",
+            "In case of any discrepancy or special circumstance, ineligible candidates are advised to visit the Head Office to resolve their issue."
+        ],
+        "sop_instructions": "Receptionist Guidance\n\n1. How to Guide a Candidate\n1. Register online on the SVP International website.\n2. Complete your profile by entering required details.\n3. Pay the assessment fee of USD 50 online.\n4. Book your test (select trade, center, and date).\n5. Download and print your Roll Number Slip.\n6. Appear for the test on given date, time, and venue.\n7. If passed, result and certificate will be available online within 24 hours.\n2. Receptionist Checklist\n\u2022 Have you registered online?\n\u2022 Have you paid the fee?\n\u2022 Have you booked your test?\n\u2022 Do you have your Roll Number Slip?\n3. Important Instructions\n\u2022 Bring your passport and Roll Number Slip.\n\u2022 Arrive at least 15 minutes before your test time.\n4. Special Case Handling\n\u2022 Candidates who appeared in the last 5 years are not eligible.\n\u2022 Refer any issue or special case to Head Office."
+    }
+}
